@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Sou Leve — E-book grátis: Emagreça sem passar fome</title>
+  <meta name="description" content="Baixe o e-book gratuito Sou Leve e descubra 3 hábitos simples para emagrecer sem passar fome. Dicas práticas, alimentos que aceleram o metabolismo e uma rotina fácil de seguir." />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sou Leve — E-book grátis: Emagreça sem passar fome" />
+  <meta property="og:description" content="Baixe o e-book gratuito Sou Leve e descubra 3 hábitos simples para emagrecer sem passar fome." />
+  <meta property="og:image" content="/assets/og-image.jpg" />
+  <meta property="og:url" content="https://www.seusite.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Pixel Meta / GA4 -->
+  <!-- Cole aqui seus scripts do Meta Pixel e do GA4 -->
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap core CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ====== BREVO (parte recomendada no <head>) ====== -->
+  <style>
+    /* Fontes e estilos do Brevo (copiados do seu embed) */
+    @font-face {
+      font-display: block;
+      font-family: Roboto;
+      src: url(https://assets.brevo.com/font/Roboto/Latin/normal/normal/7529907e9eaf8ebb5220c5f9850e3811.woff2) format("woff2"),
+           url(https://assets.brevo.com/font/Roboto/Latin/normal/normal/25c678feafdc175a70922a116c9be3e7.woff) format("woff")
+    }
+    @font-face {
+      font-display: fallback;
+      font-family: Roboto;
+      font-weight: 600;
+      src: url(https://assets.brevo.com/font/Roboto/Latin/medium/normal/6e9caeeafb1f3491be3e32744bc30440.woff2) format("woff2"),
+           url(https://assets.brevo.com/font/Roboto/Latin/medium/normal/71501f0d8d5aa95960f6475d5487d4c2.woff) format("woff")
+    }
+    @font-face {
+      font-display: fallback;
+      font-family: Roboto;
+      font-weight: 700;
+      src: url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/3ef7cf158f310cf752d5ad08cd0e7e60.woff2) format("woff2"),
+           url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/ece3a1d82f18b60bcce0211725c476aa.woff) format("woff")
+    }
+    #sib-container input:-ms-input-placeholder,
+    #sib-container input::placeholder,
+    #sib-container textarea::placeholder {
+      text-align: left; font-family: Helvetica, sans-serif; color: #c0ccda;
+    }
+    #sib-container a { text-decoration: underline; color: #2BB2FC; }
+  </style>
+  <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+  <!-- ====== /BREVO ====== -->
+
+  <style>
+    :root{
+      --brand-deep:#1b5e20;
+      --brand:#2e7d32;
+      --brand-light:#66bb6a;
+      --brand-verylight:#e8f5e9;
+      --brand-accent:#a5d6a7;
+    }
+    body { font-family: 'Lato', sans-serif; }
+    .btn-primary{ background-color:var(--brand); border-color:var(--brand); }
+    .btn-primary:hover, .btn-primary:focus{ background-color:var(--brand-deep); border-color:var(--brand-deep); }
+    .text-primary{ color:var(--brand)!important; }
+    .bg-primary{ background-color:var(--brand)!important; }
+    a{ color:var(--brand); }
+    a:hover{ color:var(--brand-deep); }
+
+    .masthead { position: relative; background: url('assets/img/hero-nature.jpg') center/cover no-repeat; padding: 7rem 0; }
+    .masthead::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.45); }
+    .masthead .content { position: relative; z-index: 1; }
+
+    .features-icons{ background:var(--brand-verylight); }
+    .features-icons .features-icons-icon { height: 7rem; }
+    .showcase .showcase-img { min-height: 30rem; background-size: cover; background-position:center; }
+    .call-to-action { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%); padding: 4rem 0; }
+    .timer-bar { background:var(--brand-deep); color:#fff; text-align:center; font-weight:600; padding:0.5rem; font-size:1.05rem; }
+    .badge-accent{ background:var(--brand-light); color:#0b2c0e; }
+  </style>
+</head>
+<body>
+
+  <!-- Cronômetro persuasivo -->
+  <div class="timer-bar">
+    Oferta disponível apenas por: <span id="countdown">15:00</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-light bg-light sticky-top" aria-label="Barra de navegação">
+    <div class="container">
+      <a class="navbar-brand" href="#">Sou Leve</a>
+      <a class="btn btn-primary" href="#signup">Baixar e-book grátis</a>
+    </div>
+  </nav>
+
+  <!-- Masthead -->
+  <header class="masthead text-white">
+    <div class="container position-relative content" id="conteudo">
+      <div class="row justify-content-center">
+        <div class="col-xl-7 text-center">
+          <h1 class="mb-3">Emagreça sem passar fome com nosso guia gratuito</h1>
+          <p class="lead mb-4">Descubra como <strong>mulheres reais</strong> estão perdendo peso com saúde usando estratégias simples e eficazes. Ganhe seu <strong>e-book grátis</strong> agora mesmo!</p>
+
+          <!-- ====== FORMULÁRIO COMPACTO (TOPO) -> envia para o mesmo endpoint do Brevo ====== -->
+          <form class="bg-white text-dark rounded-3 p-3 p-sm-4 shadow-sm mt-3" method="POST"
+                action="https://0a706dad.sibforms.com/serve/MUIFACfTJk7C-g-T3E9ETMLH6Rm6sdB0S2AgXzCU3fSZ3tbyxuL2VzD_DMndlZv-I9KT7zJADoOHHsZwFc-XQ_XrO_6_WJL78hGqbHhULxwwopXfWUafedglnkB-nnAKfKnVdmpPSEoifSWwOEf6iH9WhsqZ_g_JuXIq9QyTff1s2hjkBQ2qSzhjSzCfMkf3zly-pM7ZCr020GF1">
+            <div class="input-group">
+              <input type="email" class="form-control form-control-lg" name="EMAIL" placeholder="Digite seu melhor e-mail" required>
+              <input type="hidden" name="locale" value="pt">
+              <button class="btn btn-primary btn-lg" type="submit">Quero meu e-book</button>
+            </div>
+            <small class="text-muted d-block mt-2">Você receberá o e-book no seu e-mail.</small>
+          </form>
+          <!-- ====== /FORMULÁRIO COMPACTO ====== -->
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Benefícios -->
+  <section class="features-icons bg-light text-center py-5" id="beneficios">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+            <div class="features-icons-icon d-flex"><i class="bi-fire m-auto text-primary"></i></div>
+            <h3>Queime gordura naturalmente</h3>
+            <p class="lead mb-0">Técnicas simples que aceleram seu metabolismo e aumentam seu gasto calórico.</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+            <div class="features-icons-icon d-flex"><i class="bi-egg-fried m-auto text-primary"></i></div>
+            <h3>Alimentação descomplicada</h3>
+            <p class="lead mb-0">Aprenda quais alimentos aceleram a queima de gordura e como combiná-los.</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="features-icons-item mx-auto mb-0 mb-lg-3">
+            <div class="features-icons-icon d-flex"><i class="bi-calendar-check m-auto text-primary"></i></div>
+            <h3>Rotina leve e sustentável</h3>
+            <p class="lead mb-0">Um plano de 7 dias fácil de seguir, sem sofrimentos nem dietas radicais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="testimonials text-center bg-light py-5" style="background:var(--brand-verylight)">
+    <div class="container">
+      <h2 class="mb-5">Elas já começaram e aprovaram</h2>
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="testimonial-item mx-auto mb-5 mb-lg-0">
+            <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-m1.jpg" alt="Aluna sorrindo após resultados" loading="lazy" />
+            <h5>Mariana P.</h5>
+            <p class="fw-light mb-0">“Perdi 3,2 kg em 21 dias sem passar fome. O plano é realista.”</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="testimonial-item mx-auto mb-5 mb-lg-0">
+            <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-m2.jpg" alt="Aluna com smoothie verde" loading="lazy" />
+            <h5>Fernanda S.</h5>
+            <p class="fw-light mb-0">“As combinações de alimentos fizeram toda a diferença pra mim.”</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="testimonial-item mx-auto mb-0 mb-lg-0">
+            <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-m3.jpg" alt="Aluna caminhando ao ar livre" loading="lazy" />
+            <h5>Sarah W.</h5>
+            <p class="fw-light mb-0">“Simples de seguir. Recomendo!”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action / Formulário (embed HTML COMPLETO do Brevo) -->
+  <section class="call-to-action text-white text-center" id="signup">
+    <div class="container position-relative">
+      <div class="row justify-content-center">
+        <div class="col-xl-7">
+          <h2 class="mb-4">Garanta seu e-book gratuito</h2>
+
+          <!-- ====== BREVO HTML EMBED (SEM ROLAGEM) ====== -->
+          <div class="sib-form" style="text-align:center; background-color:#1f6627;">
+            <div id="sib-form-container" class="sib-form-container">
+              <div id="error-message" class="sib-form-message-panel"
+                   style="font-size:16px; text-align:left; font-family:Helvetica, sans-serif; color:#661d1d; background-color:#ffeded; border-radius:3px; border-color:#ff4949;max-width:540px;">
+                <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+                  <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon">
+                    <path d="M256 40c118.621 0 216 96.075 216 216 0 119.291-96.61 216-216 216-119.244 0-216-96.562-216-216 0-119.203 96.602-216 216-216m0-32C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm-11.49 120h22.979c6.823 0 12.274 5.682 11.99 12.5l-7 168c-.268 6.428-5.556 11.5-11.99 11.5h-8.979c-6.433 0-11.722-5.073-11.99-11.5l-7-168c-.283-6.818 5.167-12.5 11.99-12.5zM256 340c-15.464 0-28 12.536-28 28s12.536 28 28 28 28-12.536 28-28-12.536-28-28-28z"/>
+                  </svg>
+                  <span class="sib-form-message-panel__inner-text">Algo deu errado… Tente de novo.</span>
+                </div>
+              </div>
+
+              <div id="success-message" class="sib-form-message-panel"
+                   style="font-size:16px; text-align:left; font-family:Helvetica, sans-serif; color:#085229; background-color:#e7faf0; border-radius:3px; border-color:#13ce66;max-width:540px;">
+                <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+                  <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon">
+                    <path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 464c-118.664 0-216-96.055-216-216 0-118.663 96.055-216 216-216 118.664 0 216 96.055 216 216 0 118.663-96.055 216-216 216zm141.63-274.961L217.15 376.071c-4.705 4.667-12.303 4.637-16.97-.068l-85.878-86.572c-4.667-4.705-4.637-12.303.068-16.97l8.52-8.451c4.705-4.667 12.303-4.637 16.97.068l68.976 69.533 163.441-162.13c4.705-4.667 12.303-4.637 16.97.068l8.451 8.52c4.668 4.705 4.637 12.303-.068 16.97z"/>
+                  </svg>
+                  <span class="sib-form-message-panel__inner-text">Pronto! Seu E-Book está a caminho, confira seu e-mail.</span>
+                </div>
+              </div>
+
+              <div id="sib-container" class="sib-container--large sib-container--vertical"
+                   style="text-align:center; background-color:#fff; max-width:540px; border-radius:3px; border:1px solid #a3b7cd; direction:ltr">
+                <form id="sib-form" method="POST"
+                      action="https://0a706dad.sibforms.com/serve/MUIFACfTJk7C-g-T3E9ETMLH6Rm6sdB0S2AgXzCU3fSZ3tbyxuL2VzD_DMndlZv-I9KT7zJADoOHHsZwFc-XQ_XrO_6_WJL78hGqbHhULxwwopXfWUafedglnkB-nnAKfKnVdmpPSEoifSWwOEf6iH9WhsqZ_g_JuXIq9QyTff1s2hjkBQ2qSzhjSzCfMkf3zly-pM7ZCr020GF1"
+                      data-type="subscription">
+                  <div style="padding: 8px 0;">
+                    <div class="sib-form-block" style="font-size:32px; font-weight:700; font-family:Helvetica, sans-serif; color:#088e46;">
+                      <p>Receba seu E-Book Grátis de Emagrecimento</p>
+                    </div>
+                  </div>
+                  <div style="padding: 8px 0;">
+                    <div class="sib-form-block" style="font-size:16px; font-family:Helvetica, sans-serif; color:#0aa03e;">
+                      <div class="sib-text-form-block">
+                        <p>+6.200 pessoas já baixaram e começaram sua jornada.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div style="padding: 8px 0;">
+                    <div class="sib-input sib-form-block">
+                      <div class="form__entry entry_block">
+                        <div class="form__label-row">
+                          <label class="entry__label" style="font-weight:700; font-size:16px; font-family:Helvetica, sans-serif; color:#3c4858;" for="EMAIL" data-required="*">
+                            Insira seu e-mail para receber seu E-Book!
+                          </label>
+                          <div class="entry__field">
+                            <input class="input" type="text" id="EMAIL" name="EMAIL" autocomplete="off" placeholder="EMAIL" data-required="true" required />
+                          </div>
+                        </div>
+                        <label class="entry__error entry__error--primary"
+                               style="font-size:16px; font-family:Helvetica, sans-serif; color:#661d1d; background-color:#ffeded; border-radius:3px; border-color:#ff4949;"></label>
+                        <label class="entry__specification" style="font-size:12px; font-family:Helvetica, sans-serif; color:#8390A4;">
+                          Forneça seu e-mail para assinar. Por exemplo: abc@xyz.com
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                  <div style="padding: 8px 0;">
+                    <div class="sib-form-block" style="text-align:left">
+                      <button class="sib-form-block__button sib-form-block__button-with-loader"
+                              style="font-size:16px; font-weight:700; font-family:Helvetica, sans-serif; color:#FFF; background-color:#0a6e26; border-radius:3px; border-width:0;"
+                              form="sib-form" type="submit">
+                        <svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512"></svg>
+                        QUERO MEU E-BOOK
+                      </button>
+                    </div>
+                  </div>
+
+                  <input type="text" name="email_address_check" value="" class="input--hidden">
+                  <input type="hidden" name="locale" value="pt">
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- ====== /BREVO HTML EMBED ====== -->
+
+          <p class="mt-3 mb-0 small opacity-75">
